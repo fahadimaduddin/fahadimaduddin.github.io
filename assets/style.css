@@ -274,6 +274,27 @@ ol.rows > li { grid-template-columns: 138px minmax(0, 1fr); gap: 4px 20px; }
   .name { font-size: 34px; }
 }
 
+/* ---------- custom scrollbar ---------- */
+:root { --thumb: rgba(7, 65, 80, 0.38); --thumb-hover: #074150; }
+:root[data-theme='dark'] { --thumb: rgba(92, 198, 218, 0.34); --thumb-hover: #5cc6da; }
+html { scrollbar-gutter: auto; }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--thumb);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  border-radius: 8px;
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--thumb-hover); background-clip: padding-box; border: 3px solid transparent; }
+::-webkit-scrollbar-corner { background: transparent; }
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-width: thin; scrollbar-color: var(--thumb-hover) transparent; }
+}
+::selection { background: var(--brand); color: #fff; }
+:root[data-theme='dark'] ::selection { background: #5cc6da; color: #04222a; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
