@@ -1,11 +1,6 @@
-title: Fahad Imaduddin # your name (or website title) here
-logo: "/avatar.png?raw=true" # your photo (or logo) here
-description: > # your text below (remove <br> elements if you don't need line breaks)
- Fullstack Engineer
-  <br><br>
-  <a href="mailto:fahadimaduddin@hotmail.com">fahadimaduddin@hotmail.com </a>
-  <br>
-  <a href="https://www.linkedin.com/in/fahadimaduddin/">LinkedIn Profile</a>
-  <br>
-  <a href="https://www.github.com/fahadimaduddin/">Github Profile</a> 
-theme: jekyll-theme-minimal
+title: Fahad Imaduddin
+description: Senior Software Engineer in Karachi, Pakistan. SharePoint (SPFx), .NET and Power Platform.
+url: https://fahadimaduddin.github.io
+# Static site: no Jekyll theme is used. index.html is served as it is.
+exclude:
+  - README.md
